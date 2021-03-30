@@ -7,6 +7,18 @@
 ***
 
 **note:- I'm sharing my knowledge, what I know in pandas** 
-**steps:- ** 
-1. install pandas on your machine or os
 
+***
+### Steps: 
+1. install pandas on your machine or os<br>
+   personally, I prefer pip you can use conda as well <br>
+   ```sh
+   pip3 install pandas 
+2. install jupyter-notebook using pip 
+   ```sh 
+    pip3 install jupyter-notebook -y 
+3. Open notebook 
+4. import pandas module
+    ```python3 
+       import pandas as pd
+5. and start exercise 

@@ -5,6 +5,8 @@
 ## Introduction to PANDAS module 
 
 ***
+## What is Pandas module 
+* Pandas is an open-source Python Library providing high-performance data manipulation and analysis tool using its powerful data structures. The name Pandas is derived from the word Panel Data – an Econometrics from Multidimensional data.
 
 **note:- I'm sharing my knowledge, what I know in pandas** 
 
